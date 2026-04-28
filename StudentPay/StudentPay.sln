@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentPay", "StudentPay.csproj", "{59117502-ECCA-4EC8-8092-F9DD84B52415}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{59117502-ECCA-4EC8-8092-F9DD84B52415}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59117502-ECCA-4EC8-8092-F9DD84B52415}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59117502-ECCA-4EC8-8092-F9DD84B52415}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59117502-ECCA-4EC8-8092-F9DD84B52415}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5480ED7E-2BF8-4A5B-9977-87F73301BB3A}
+	EndGlobalSection
+EndGlobal
